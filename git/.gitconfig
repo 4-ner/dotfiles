@@ -1,0 +1,62 @@
+[user]
+  name = Yasuaki Kinjo
+  email = mail@4-ner.com
+[color]
+  branch = always
+  diff = always
+  interactive = always
+  status = always
+[push]
+  default = upstream # defaultのpush先はtrackingしているリポジトリ
+[core]
+  excludesfile = ~/.gitignore  # globalな.gitignoreの指定
+  autocrlf = input                 # CRLFを自動変換
+  editor = vim
+  quotepath = false
+  ui = auto
+[merge]
+  tool = vimdiff
+[branch]
+  autosetuprebase = always
+[pull]
+  rebase = true
+[alias]
+	co = checkout
+	br = branch
+	mg = merge
+	stat = status
+	st = status
+	ds = diff --stat
+	sm = submodule
+	ci = commit
+	cia = commit --amend
+	l = log
+	lo = log --oneline
+	lg = log --graph --pretty=format:'%C(yellow)%h%C(green)%d%Creset %s %Cblue[%ad]%C(bold blue)<%an>%Creset' --abbrev-commit --date=short --branches
+	sc = svn clone -s
+	sd = svn dcommit
+	sr = svn rebase
+	ri2 = rebase -i HEAD~2
+	ri3 = rebase -i HEAD~3
+	ri4 = rebase -i HEAD~4
+	ri5 = rebase -i HEAD~5
+	ri6 = rebase -i HEAD~6
+	dt = difftool
+	mt = mergetool
+
+
+[tig "bind"]
+  generic = g move-first-line
+  generic = G move-last-line
+  generic = ^F move-page-down
+  generic = ^B move-page-up
+[ghq]
+	root = ~/Works/src/hobby
+[ghq "https://github.com/cdv-inc"]
+	root = ~/Works/src/cdv-inc
+[ghq "ssh://git@github.com/cdv-inc/"]
+	root = ~/Works/src/cdv-inc
+[ghq "ssh://git@github.com/RQC-Media/"]
+	root = ~/Works/src/cdv-inc
+[init]
+	defaultBranch = main
