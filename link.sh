@@ -35,5 +35,8 @@ backup_and_link "$DOTFILES_DIR/starship/starship.toml" "$HOME/.config/starship.t
 # git
 backup_and_link "$DOTFILES_DIR/git/.gitconfig" "$HOME/.gitconfig"
 
+# vimrc
+backup_and_link "$DOTFILES_DIR/vim/.vimrc" "$HOME/.vimrc"
+
 echo "[link] Done ✅"
 
